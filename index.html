@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Myntra Clone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav-wrap">
+        <div class="logo">MYNTRA</div>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="#">Men</a>
+          <a href="#">Women</a>
+          <a href="#">Kids</a>
+          <a href="#">Home & Living</a>
+          <a href="#">Beauty</a>
+          <a href="#" class="studio-link"
+            >Studio <span class="new-tag">NEW</span></a
+          >
+        </nav>
+
+        <div class="search-wrap">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search for products, brands and more"
+          />
+        </div>
+
+        <div class="actions">
+          <button class="action-btn">Profile</button>
+          <button class="action-btn">Wishlist</button>
+          <button class="action-btn cart-btn" id="cartBtn">
+            Bag <span id="cartCount">0</span>
+          </button>
+          <button class="menu-btn" id="menuBtn">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <button class="slide-btn prev" id="prevSlide">&#10094;</button>
+        <div class="hero-slides" id="heroSlides">
+          <article class="slide slide-1 active">
+            <div class="slide-content">
+              <h1>Big Fashion Festival</h1>
+              <p>Up to 70% off on top brands. Fresh styles. Fast delivery.</p>
+              <button class="primary-btn">Shop Now</button>
+            </div>
+          </article>
+          <article class="slide slide-2">
+            <div class="slide-content">
+              <h1>Summer Collection 2026</h1>
+              <p>Light fabrics, bold colors and your favorite silhouettes.</p>
+              <button class="primary-btn">Explore</button>
+            </div>
+          </article>
+          <article class="slide slide-3">
+            <div class="slide-content">
+              <h1>Beauty Bonanza</h1>
+              <p>Skincare and makeup essentials from top global brands.</p>
+              <button class="primary-btn">Buy Beauty</button>
+            </div>
+          </article>
+        </div>
+        <button class="slide-btn next" id="nextSlide">&#10095;</button>
+      </section>
+
+      <section class="section container">
+        <h2>Shop By Category</h2>
+        <div class="categories">
+          <article class="category-card">Men</article>
+          <article class="category-card">Women</article>
+          <article class="category-card">Kids</article>
+          <article class="category-card">Footwear</article>
+          <article class="category-card">Accessories</article>
+          <article class="category-card">Beauty</article>
+        </div>
+      </section>
+
+      <section class="section container">
+        <h2>Trending Deals</h2>
+        <div class="deal-grid">
+          <article class="deal-card">
+            <p>Min 40% Off</p>
+            <h3>Sportswear</h3>
+          </article>
+          <article class="deal-card">
+            <p>Flat 50% Off</p>
+            <h3>Ethnic Sets</h3>
+          </article>
+          <article class="deal-card">
+            <p>Buy 1 Get 1</p>
+            <h3>Casual Tees</h3>
+          </article>
+          <article class="deal-card">
+            <p>Under Rs 999</p>
+            <h3>Footwear</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="products-head">
+          <h2>Popular Products</h2>
+          <p id="resultText">Showing all products</p>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <h4>ONLINE SHOPPING</h4>
+          <a href="#">Men</a>
+          <a href="#">Women</a>
+          <a href="#">Kids</a>
+          <a href="#">Home & Living</a>
+        </div>
+        <div>
+          <h4>CUSTOMER POLICIES</h4>
+          <a href="#">Contact Us</a>
+          <a href="#">FAQ</a>
+          <a href="#">T&C</a>
+          <a href="#">Track Orders</a>
+        </div>
+        <div>
+          <h4>USEFUL LINKS</h4>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+          <a href="#">Site Map</a>
+          <a href="#">Corporate</a>
+        </div>
+      </div>
+      <p class="copyright">2026 Myntra Clone. Built with HTML, CSS and JS.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
